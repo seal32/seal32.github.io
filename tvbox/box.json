@@ -3,7 +3,7 @@
 
 //爬虫文件地址：
 {
-"spider": "./tvbox/fan.txt;md5;fa149671d3bfb3a718b98c77f47cef45",
+"spider": "https://tv.seal32.cn/tvbox/fan.txt;md5;fa149671d3bfb3a718b98c77f47cef45",
 
 //直播源地址：
 "lives":
