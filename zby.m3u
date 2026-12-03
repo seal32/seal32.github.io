@@ -6,7 +6,7 @@ http://xk8.top:8001/rtp/239.69.2.20:11274
 http://xk8.top:8001/rtp/239.69.2.19:11268
 
 #EXTINF:-1 tvg-name="无线新闻" tvg-logo="./logo/无线新闻.png" group-title="常看",无线新闻
-http://beishan008.asuscomm.com:8890/bysid/83.m3u8
+http://120.234.44.98:18180/TV00000000000000000034@HHZT
 
 #EXTINF:-1 tvg-name="翡翠台" tvg-logo="./logo/翡翠台.png" group-title="常看",翡翠台
 http://116.199.5.51:8114/hls/Fsv_chan_hls_se_idx=31&FvSeid=1&Fsv_ctype=LIVES&Fsv_otype=1&Provider_id=0&Pcontent_id=8114.m3u8

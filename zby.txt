@@ -12,7 +12,7 @@
 凤凰资讯,http://ak.ws.sc.cn:8100/rtp/239.93.5.118:8708
 凤凰资讯,http://gq.scvip.net.cn:8100/rtp/239.93.5.118:8708
 
-无线新闻,http://beishan008.asuscomm.com:8890/bysid/83.m3u8
+无线新闻,http://120.234.44.98:18180/TV00000000000000000034@HHZT
 
 翡翠台,http://116.199.5.51:8114/Fsv_chan_hls_se_idx=31&FvSeid=1&Fsv_ctype=LIVES&Fsv_otype=1&Provider_id=&Pcontent_id=.m3u8
 翡翠台,http://iptv.4666888.xyz/iptv2A.php?id=28
