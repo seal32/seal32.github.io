@@ -61,6 +61,9 @@ https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
 #EXTINF:-1 tvg-name="HOY77" tvg-logo="./logo/HOY77.png" group-title="港台",HOY77
 https://fast.hidns.vip/163189/hoy
 
+#EXTINF:-1 tvg-name="NOW新闻" tvg-logo="./logo/NOW新闻.png" group-title="港台",NOW新闻
+https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
+
 #EXTINF:-1 tvg-name="CCTV1" tvg-logo="./logo/CCTV1.png" group-title="央视",CCTV1
 http://116.199.5.51:8114/hls/Fsv_chan_hls_se_idx=2&FvSeid=1&Fsv_ctype=LIVES&Fsv_otype=1&Provider_id=0&Pcontent_id=8114.m3u8
 #EXTINF:-1 tvg-name="CCTV1" tvg-logo="./logo/CCTV1.png" group-title="央视",CCTV1
