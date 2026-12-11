@@ -1,5 +1,5 @@
 更新日期,#genre#
-2026/12/10 18:05,
+2026/12/11 19:16,
 💝常看,#genre#
 凤凰中文,http://playtv-live.ifeng.com/live/06OLEGEGM4G_audio.m3u8$IPV4•线路1
 凤凰中文,http://k.061899.xyz/k.php?id=fhzw$IPV4•线路2
@@ -157,7 +157,7 @@ CCTV5,https://zby.130519.xyz/PLTV/11/224/3221225734/index.m3u8$IPV4•线路8
 CCTV5,http://111.29.9.33:6610/000000001000/1000000001000004794/index.m3u8?channel-id=bestzb&Contentid=1000000001000004794&livemode=1&stbId=3$IPV4•线路9
 CCTV5,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226731/1.m3u8$IPV4•线路10
 CCTV5+,http://148.135.93.213/live.php?id=CCTV5p$IPV4•线路1
-CCTV5+,https://iptv.raind.fun/relay/ysp-cctv5p.m3u8$IPV4•线路2
+CCTV5+,http://vapi.91kds.cc/live1/dsdq.m3u8?id=cctv5p&apiKey=f809b8f71047ce428d04cebfc1b77ab2$IPV4•线路2
 CCTV5+,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv5p$IPV4•线路3
 CCTV5+,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv5p$IPV4•线路4
 CCTV5+,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226711/1.m3u8$IPV4•线路5
@@ -167,7 +167,7 @@ CCTV5+,http://120.76.248.139/live/bfgd/4200000246.m3u8$IPV4•线路8
 CCTV5+,http://tvbox6.icu/tv/migu.php?id=cctv5p$IPV4•线路9
 CCTV5+,http://111.29.9.33:6610/000000001000/1000000001000020505/index.m3u8?channel-id=bestzb&Contentid=1000000001000020505&livemode=1&stbId=3$IPV4•线路10
 CCTV16,http://101.35.240.114:88/live.php?id=CCTV16$IPV4•线路1
-CCTV16,https://iptv.raind.fun/relay/ysp-cctv16.m3u8$IPV4•线路2
+CCTV16,http://vapi.91kds.cc/live1/dsdq.m3u8?id=cctv16hd&apiKey=f809b8f71047ce428d04cebfc1b77ab2$IPV4•线路2
 CCTV16,http://j.s.bkpcp.top/jj/cctv16$IPV4•线路3
 CCTV16,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv16hd$IPV4•线路4
 CCTV16,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv16$IPV4•线路5
@@ -238,15 +238,15 @@ CCTV2,https://zby.130519.xyz/PLTV/11/224/3221226122/index.m3u8$IPV4•线路8
 CCTV2,http://111.29.9.33:6610/000000001000/1000000001000012442/index.m3u8?channel-id=bestzb&Contentid=1000000001000012442&livemode=1&stbId=3$IPV4•线路9
 CCTV2,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226739/1.m3u8$IPV4•线路10
 CCTV3,http://101.35.240.114:88/live.php?id=CCTV3$IPV4•线路1
-CCTV3,http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路2
-CCTV3,http://183.215.134.239:19901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路3
-CCTV3,http://39.152.103.17:8089/tsfile/live/1002_1.m3u8$IPV4•线路4
-CCTV3,http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路5
-CCTV3,http://tvbox6.icu/tv/migu.php?id=cctv3$IPV4•线路6
-CCTV3,http://iptv.huuc.edu.cn/hls/cctv3hd.m3u8$IPV4•线路7
-CCTV3,http://175.8.28.207:9999/tsfile/live/0003_1.m3u8$IPV4•线路8
-CCTV3,http://t.061899.xyz/tl/tl.php?id=cctv3$IPV4•线路9
-CCTV3,http://112.27.235.94:8000/hls/3/index.m3u8$IPV4•线路10
+CCTV3,http://183.215.134.239:19901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路2
+CCTV3,http://39.152.103.17:8089/tsfile/live/1002_1.m3u8$IPV4•线路3
+CCTV3,http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路4
+CCTV3,http://tvbox6.icu/tv/migu.php?id=cctv3$IPV4•线路5
+CCTV3,http://iptv.huuc.edu.cn/hls/cctv3hd.m3u8$IPV4•线路6
+CCTV3,http://175.8.28.207:9999/tsfile/live/0003_1.m3u8$IPV4•线路7
+CCTV3,http://t.061899.xyz/tl/tl.php?id=cctv3$IPV4•线路8
+CCTV3,http://112.27.235.94:8000/hls/3/index.m3u8$IPV4•线路9
+CCTV3,https://zby.130519.xyz/PLTV/11/224/3221225766/index.m3u8$IPV4•线路10
 CCTV6,http://101.35.240.114:88/live.php?id=CCTV6$IPV4•线路1
 CCTV6,http://43.251.226.89:8080/play/7.m3u8$IPV4•线路2
 CCTV6,http://tvbox6.icu/tv/migu.php?id=cctv6$IPV4•线路3
@@ -268,8 +268,8 @@ CCTV7,https://zby.130519.xyz/PLTV/11/224/3221225701/index.m3u8$IPV4•线路8
 CCTV7,http://111.29.9.33:6610/000000001000/1000000001000017218/index.m3u8?channel-id=bestzb&Contentid=1000000001000017218&livemode=1&stbId=3$IPV4•线路9
 CCTV7,http://rrs03.hw.gmcc.net:8088/PLTV/651/224/3221226721/1.m3u8$IPV4•线路10
 CCTV8,http://101.35.240.114:88/live.php?id=CCTV8$IPV4•线路1
-CCTV8,http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路2
-CCTV8,http://183.215.134.239:19901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路3
+CCTV8,http://183.215.134.239:19901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路2
+CCTV8,http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路3
 CCTV8,http://tvbox6.icu/tv/migu.php?id=cctv8$IPV4•线路4
 CCTV8,http://iptv.huuc.edu.cn/hls/cctv8hd.m3u8$IPV4•线路5
 CCTV8,http://175.8.28.207:9999/tsfile/live/0008_1.m3u8$IPV4•线路6
@@ -344,13 +344,13 @@ CCTV17,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd$IPV4•线路4
 CCTV17,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv17$IPV4•线路5
 CCTV17,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226660/1.m3u8$IPV4•线路6
 CCTV17,https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$IPV4•线路7
-CCTV17,https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$IPV4•线路8
-CCTV17,http://tvbox6.icu/tv/migu.php?id=cctv17$IPV4•线路9
-CCTV17,http://120.76.248.139/live/bfgd/4200000204.m3u8$IPV4•线路10
+CCTV17,http://tvbox6.icu/tv/migu.php?id=cctv17$IPV4•线路8
+CCTV17,http://120.76.248.139/live/bfgd/4200000204.m3u8$IPV4•线路9
+CCTV17,http://p.ytelc.com/169l/0/cctv.php?id=cctv17$IPV4•线路10
 CCTV4K,http://p.ytelc.com/169l/0/cctv.php?id=cctv4k$IPV4•线路1
 CCTV4K,http://www.tszhgjj.cn:7000/rtp/239.253.93.134:6631$IPV4•线路2
 CCTV4K,http://67.220.71.199:2347/livehttpplay?channel_id=30029$IPV4•线路3
-CCTV4K,http://14.145.187.250:4022/rtp/239.77.1.180:5146$IPV4•线路4
+CCTV4K,http://183.33.58.3:8686/rtp/239.77.1.180:5146$IPV4•线路4
 CCTV4K,http://198.204.240.250:82/live/cctv4k.m3u8?jsbt=1760148172&jsbk=8ce47519e62b009dfa80f8fbfb2dd932$IPV4•线路5
 CCTV4K,http://223.166.245.157:13001/cctv4k.m3u8$IPV4•线路6
 CCTV4K,http://61.145.188.90:60033/udp/239.77.0.174:5146$IPV4•线路7
@@ -437,7 +437,7 @@ CCTV4K,http://61.145.188.90:50055/udp/239.77.0.194:5146$IPV4•线路10
 重庆卫视,http://198980.xyz:8888/rtp/239.49.8.149:6000$IPV4•线路7
 重庆卫视,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226680/1.m3u8$IPV4•线路8
 重庆卫视,http://mg.hmysapp.cn:177/偷源狗/卫视/重庆卫视.php?id=301$IPV4•线路9
-重庆卫视,http://p2.ioioz.com/videojs.php?id=https://sjlivecdn9.cbg.cn/202612071305/app_2/_definst_/ls_2.stream/chunklist.m3u8$IPV4•线路10
+重庆卫视,http://p2.ioioz.com/videojs.php?id=https://sjlivecdn9.cbg.cn/202612100905/app_2/_definst_/ls_2.stream/chunklist.m3u8$IPV4•线路10
 四川卫视,http://204.12.221.218:8181/3m1080p/scws.m3u8$IPV4•线路1
 四川卫视,http://148.135.93.213/live.php?id=四川卫视$IPV4•线路2
 四川卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8$IPV4•线路3
@@ -489,7 +489,7 @@ CCTV4K,http://61.145.188.90:50055/udp/239.77.0.194:5146$IPV4•线路10
 甘肃卫视,http://198980.xyz:8888/rtp://239.49.0.250:8000$IPV4•线路7
 甘肃卫视,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226662/1.m3u8$IPV4•线路8
 甘肃卫视,http://mg.hmysapp.cn:177/偷源狗/卫视/甘肃卫视.php?id=301$IPV4•线路9
-甘肃卫视,http://tvbox6.icu/tv/migu.php?id=gsws$IPV4•线路10
+甘肃卫视,http://218.13.170.98:9901/tsfile/live/0141_1.m3u8$IPV4•线路10
 贵州卫视,http://204.12.221.218:8181/3m1080p/gzws.m3u8$IPV4•线路1
 贵州卫视,http://148.135.93.213/live.php?id=贵州卫视$IPV4•线路2
 贵州卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8$IPV4•线路3
@@ -639,7 +639,7 @@ CCTV4K,http://61.145.188.90:50055/udp/239.77.0.194:5146$IPV4•线路10
 云南卫视,http://198980.xyz:8888/rtp/239.49.0.177:8000$IPV4•线路7
 云南卫视,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226709/1.m3u8$IPV4•线路8
 云南卫视,http://mg.hmysapp.cn:177/偷源狗/卫视/云南卫视.php?id=301$IPV4•线路9
-云南卫视,http://tvbox6.icu/tv/migu.php?id=ynws$IPV4•线路10
+云南卫视,http://p2.ioioz.com/xgplayer.php?id=https://hwapi.yntv.net/ew265l/z1z6s5.m3u8$IPV4•线路10
 西藏卫视,http://204.12.221.218:8181/3m1080p/xzws.m3u8$IPV4•线路1
 西藏卫视,http://101.35.240.114:88/live.php?id=西藏卫视$IPV4•线路2
 西藏卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8$IPV4•线路3
@@ -649,7 +649,7 @@ CCTV4K,http://61.145.188.90:50055/udp/239.77.0.194:5146$IPV4•线路10
 西藏卫视,http://198980.xyz:8888/rtp/239.49.1.56:8000$IPV4•线路7
 西藏卫视,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226710/1.m3u8$IPV4•线路8
 西藏卫视,http://mg.hmysapp.cn:177/偷源狗/卫视/西藏卫视.php?id=301$IPV4•线路9
-西藏卫视,http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路10
+西藏卫视,https://live.264788.xyz/channel/xizangweishi?streamid=4b4e8ea919f1cfd5e43deed1d1675251&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$IPV4•线路10
 海峡卫视,http://8.138.7.223/tv/hxws.m3u8$IPV4•线路1
 海峡卫视,http://mg.hmysapp.cn:177/偷源狗/卫视/海峡卫视.php?id=301$IPV4•线路2
 海峡卫视,http://hlsbkmgsplive.miguvideo.com/migu/kailu/haixiaws/57/20230724/01.m3u8?msisdn=&Channel_ID=&ContentId=&HlsSubType=&HlsProfileId=&encrypt=$IPV4•线路3
@@ -699,7 +699,7 @@ CCTV4K,http://61.145.188.90:50055/udp/239.77.0.194:5146$IPV4•线路10
 农林卫视,http://8.138.7.223/%E3%80%90%E5%85%AC%E4%BC%97%E5%8F%B7%EF%BC%9A%E6%A6%B4%E8%8A%92%E7%94%B5%E8%A7%86%E3%80%91/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.m3u8$IPV4•线路7
 农林卫视,http://gslbserv.itv.cmvideo.cn:80/1000000005000266003/1.m3u8?channel-id=ystenlive&Contentid=1000000005000266003&livemode=1&stbId=toShengfen&/PLTV/&mode=0&yw=&$IPV4•线路8
 农林卫视,http://110.72.84.47:808/hls/18/index.m3u8$IPV4•线路9
-农林卫视,http://110.72.84.64:808/hls/18/index.m3u8$IPV4•线路10
+农林卫视,http://82.157.146.229:8900/play/956904896$IPV4•线路10
 三沙卫视,http://204.12.221.218:8181/3m1080p/ssws.m3u8$IPV4•线路1
 三沙卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SANSHA-HQ/G_SANSHA-HQ.m3u8$IPV4•线路2
 三沙卫视,http://107.150.60.122/live/ssws.m3u8$IPV4•线路3
@@ -725,7 +725,8 @@ CCTV4K,http://61.145.188.90:50055/udp/239.77.0.194:5146$IPV4•线路10
 山东齐鲁卫视,http://222.173.9.81/00/SNM/CHANNEL10000313/index.m3u8$IPV4•线路3
 山东齐鲁卫视,http://222.173.9.81/00/SNM/CHANNEL00000052/index.m3u8$IPV4•线路4
 山东齐鲁卫视,http://1.94.31.214/php/sdtv.php?id=sdql$IPV4•线路5
-山东齐鲁卫视,http://livealone302.iqilu.com/iqilu/qlpd.m3u8$IPV4•线路6
+山东齐鲁卫视,http://222.134.245.16:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路6
+山东齐鲁卫视,http://livealone302.iqilu.com/iqilu/qlpd.m3u8$IPV4•线路7
 🌏外国,#genre#
 ABC News,https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991276$IPV4
 News24,https://jmp2.uk/stvp-IT3200004WU$IPV4
