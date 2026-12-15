@@ -15,6 +15,7 @@
 
 无线新闻,https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
 无线新闻,http://120.234.44.98:18180/TV00000000000000000034@HHZT
+无线新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
 
 翡翠台,http://116.199.5.51:8114/Fsv_chan_hls_se_idx=31&FvSeid=1&Fsv_ctype=LIVES&Fsv_otype=1&Provider_id=&Pcontent_id=.m3u8
 翡翠台,http://iptv.4666888.xyz/iptv2A.php?id=28
